@@ -5,6 +5,7 @@ This is a modern shopping list application built with React and the `useImmer` h
 
 The app allows users to add, edit, delete, and organize shopping items with a clean and interactive user interface.
 
+YouTube Link: https://youtu.be/8mGIJBGqXRg
 ---
 
 ## Features
